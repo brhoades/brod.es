@@ -5,8 +5,21 @@ import ExperienceSubsection from './ExperienceSubsection';
 export default () => (
   <React.Fragment>
     <ExperienceSubsection
+      title="Senior Software Engineer"
+      company="1Password - Device Trust"
+      range="Jun 2026 - Now"
+    >
+      <p>
+        I developed the open source Golang agent, <a href="https://github.com/kolide/launcher">kolide/launcher</a>,
+        for 1Password’s Device Trust product. launcher orchestrates osquery
+        instances on thousands of customer devices, allowing IT admins to secure
+        their ﬂeet. I joined 1Password to spearhead the new client platform for
+        an unreleased security product.
+      </p>
+    </ExperienceSubsection>
+    <ExperienceSubsection
       title="Software Consultant"
-      company="Stealth startup"
+      company="Stealth Startup"
       range="January 2026 - March 2026"
     >
       <p>
