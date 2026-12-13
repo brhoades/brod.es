@@ -1,14 +1,15 @@
 import * as React from 'react';
-import { GoGlobe, GoMarkGithub } from 'react-icons/go';
+import { FaGithub } from 'react-icons/fa';
+import { GoGlobe } from 'react-icons/go';
 
 const styles = require('../../assets/less/sections.less');
 
 interface ProjectSubsectionPropType {
-  children: (string | JSX.Element)[] | JSX.Element;
+  children: (string | React.JSX.Element)[] | React.JSX.Element;
   github?: string;
   status?: string;
   tags?: string[];
-  title: string | JSX.Element;
+  title: string | React.JSX.Element;
   website?: string;
 }
 
@@ -17,7 +18,7 @@ export default (props: ProjectSubsectionPropType) => (
     <div className="title">
       <div className="title-group">
         <h2>{props.title}</h2>
-        {props.github && <a href={props.github} title="GitHub Repository"><GoMarkGithub /></a>}
+        {props.github && <a href={props.github} title="GitHub Repository"><FaGithub /></a>}
         {props.website && <a href={props.website} title="Visit Application"><GoGlobe /></a>}
       </div>
     </div>

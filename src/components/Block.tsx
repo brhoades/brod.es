@@ -3,8 +3,8 @@ import * as React from 'react';
 const styles = require('../assets/less/block.less');
 
 interface BlockProps {
-  children: ((string | JSX.Element)[] | string | JSX.Element);
-  header?: JSX.Element|string;
+  children: ((string | React.JSX.Element)[] | string | React.JSX.Element);
+  header?: React.JSX.Element|string;
 }
 
 const Block = (props: BlockProps) => {

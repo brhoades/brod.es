@@ -1,10 +1,10 @@
 import * as React from 'react';
 
 interface ExperienceSubsectionPropType {
-  children: (string | JSX.Element)[] | JSX.Element;
-  company: string | JSX.Element;
-  range: string | JSX.Element;
-  title: string | JSX.Element;
+  children: (string | React.JSX.Element)[] | React.JSX.Element;
+  company: string | React.JSX.Element;
+  range: string | React.JSX.Element;
+  title: string | React.JSX.Element;
 }
 
 export default (props: ExperienceSubsectionPropType) => (

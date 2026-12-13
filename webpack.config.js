@@ -15,6 +15,7 @@ module.exports = {
     publicPath: "/",
     filename: "[name].[contenthash:8].js",
     chunkFilename: "[name].[contenthash:8].js",
+    clean: true,
   },
   module: {
     rules: [
@@ -28,9 +29,9 @@ module.exports = {
       },
       {
         test: /\.(jpg|png|gif|svg|webp|eot|woff2?|ttf)$/,
-        loader: "file-loader",
-        options: {
-          name: "[name].[ext]",
+        type: "asset/resource",
+        generator: {
+          filename: "[name][ext]",
         },
       },
       {
