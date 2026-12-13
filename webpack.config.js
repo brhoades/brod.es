@@ -13,8 +13,8 @@ module.exports = {
   output: {
     path: path.resolve(__dirname, "dist"),
     publicPath: "/",
-    filename: "[name].[hash:8].js",
-    chunkFilename: "[name].[hash:8].js",
+    filename: "[name].[contenthash:8].js",
+    chunkFilename: "[name].[contenthash:8].js",
   },
   module: {
     rules: [
@@ -63,7 +63,7 @@ module.exports = {
     new CopyWebpackPlugin({
       patterns: [{
         from: "./src/assets/img/*",
-        to: "./assets/[name].[ext]",
+        to: "./assets/[name][ext]",
       }],
     }),
     new HtmlWebpackPlugin({
@@ -93,10 +93,7 @@ if (process.env.NODE_ENV === "production") {
     minimize: true,
     minimizer: [
       new TerserPlugin({
-        cache: true,
         parallel: true,
-        sourceMap: true, // Must be set to true if using source-maps in production
-        terserOptions: {}
       }),
     ],
   }
